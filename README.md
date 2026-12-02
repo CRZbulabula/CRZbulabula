@@ -7,11 +7,11 @@ Welcome to email me to discuss the related issues :) -- yongzao@apache.org
 
 ## ⚡ Recent Activities
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1145](https://github.com/apache/tsfile/pull/1145) in [apache/tsfile](https://github.com/apache/tsfile)
-2. 💪 Opened PR [#19405](https://github.com/apache/iotdb/pull/19405) in [apache/iotdb](https://github.com/apache/iotdb)
-3. 🗣 Commented on [#19273](https://github.com/apache/iotdb/pull/19273#issuecomment-7152200316) in [apache/iotdb](https://github.com/apache/iotdb)
-4. 🗣 Commented on [#19272](https://github.com/apache/iotdb/pull/19272#issuecomment-7152196640) in [apache/iotdb](https://github.com/apache/iotdb)
-5. ❌ Closed PR [#1801](https://github.com/alibaba/DataX/pull/1801) in [alibaba/DataX](https://github.com/alibaba/DataX)
+1. 🗣 Commented on [#19273](https://github.com/apache/iotdb/pull/19273#issuecomment-7332770801) in [apache/iotdb](https://github.com/apache/iotdb)
+2. 🗣 Commented on [#19272](https://github.com/apache/iotdb/pull/19272#issuecomment-7332767620) in [apache/iotdb](https://github.com/apache/iotdb)
+3. 💪 Opened PR [#1145](https://github.com/apache/tsfile/pull/1145) in [apache/tsfile](https://github.com/apache/tsfile)
+4. 💪 Opened PR [#19405](https://github.com/apache/iotdb/pull/19405) in [apache/iotdb](https://github.com/apache/iotdb)
+5. 🗣 Commented on [#19273](https://github.com/apache/iotdb/pull/19273#issuecomment-7152200316) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 ## 🎑 Summary Cards
