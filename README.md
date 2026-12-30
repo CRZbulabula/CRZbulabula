@@ -7,11 +7,11 @@ Welcome to email me to discuss the related issues :) -- yongzao@apache.org
 
 ## ⚡ Recent Activities
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#18273](https://github.com/apache/iotdb/pull/18273) in [apache/iotdb](https://github.com/apache/iotdb)
-2. 🎉 Merged PR [#19578](https://github.com/apache/iotdb/pull/19578) in [apache/iotdb](https://github.com/apache/iotdb)
-3. 💪 Opened PR [#19578](https://github.com/apache/iotdb/pull/19578) in [apache/iotdb](https://github.com/apache/iotdb)
-4. 🎉 Merged PR [#19561](https://github.com/apache/iotdb/pull/19561) in [apache/iotdb](https://github.com/apache/iotdb)
-5. 💪 Opened PR [#19561](https://github.com/apache/iotdb/pull/19561) in [apache/iotdb](https://github.com/apache/iotdb)
+1. 🎉 Merged PR [#19861](https://github.com/apache/iotdb/pull/19861) in [apache/iotdb](https://github.com/apache/iotdb)
+2. 💪 Opened PR [#19861](https://github.com/apache/iotdb/pull/19861) in [apache/iotdb](https://github.com/apache/iotdb)
+3. ❌ Closed PR [#18273](https://github.com/apache/iotdb/pull/18273) in [apache/iotdb](https://github.com/apache/iotdb)
+4. 🎉 Merged PR [#19578](https://github.com/apache/iotdb/pull/19578) in [apache/iotdb](https://github.com/apache/iotdb)
+5. 💪 Opened PR [#19578](https://github.com/apache/iotdb/pull/19578) in [apache/iotdb](https://github.com/apache/iotdb)
 <!--END_SECTION:activity-->
 
 ## 🎑 Summary Cards
